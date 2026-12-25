@@ -1,0 +1,17 @@
+package com.bulbyash.nova;
+
+import net.minecraftforge.fml.common.Mod;
+
+@Mod(BulbyashNova.MOD_ID)
+public class BulbyashNova {
+
+    public static final String MOD_ID = "bulbyashnova";
+    public static final String NAME = "БУЛЬБЯЩ NOVA";
+
+    public BulbyashNova() {
+        System.out.println("================================");
+        System.out.println("     БУЛЬБЯЩ NOVA CLIENT");
+        System.out.println("     Client initialized!");
+        System.out.println("================================");
+    }
+}
