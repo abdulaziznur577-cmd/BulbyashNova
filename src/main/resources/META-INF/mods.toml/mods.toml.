@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="bulbyashnova"
+version="1.0.0"
+displayName="БУЛЬБЯЩ NOVA"
+authors="AnderikYOUT"
+description='''
+БУЛЬБЯЩ NOVA CLIENT
+Minecraft 1.21.11
+'''
+
+[[dependencies.bulbyashnova]]
+modId="forge"
+mandatory=true
+versionRange="[61.2.6,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.bulbyashnova]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,1.22)"
+ordering="NONE"
+side="BOTH"
